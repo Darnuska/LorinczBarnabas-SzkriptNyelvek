@@ -20,10 +20,7 @@ Ha szeretnénk akkor az Új sorozat gombbal újra lehet kezdeni a mérést.
 A program futtatásához Python 3 szükséges. Minden felhasznált modul a Python
 része, ezért külön semmit nem kell telepíteni.
 
-Indítás a projekt mappájából erre kattintva:
-
-
-python main.py
+Az indítás a projekt mappájából a "main.py"-ra kattintva történik.
 
 
 ## A program felépítése
