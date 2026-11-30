@@ -37,7 +37,7 @@ Tanult modulok:
 - tkinter.messagebox: showinfo(), showerror()
 - random: randint()
 - csv: writer(), writerow()
-- os: path.exists(), path.getsize()
+- os: path.exists(), path.getsize(), path.join(), path.dirname(), path.abspath()
 - datetime: now(), strftime()
 
 Bemutatandó modul:
@@ -84,5 +84,5 @@ after() időzítő indítja el, az ablak bezárását pedig a protocol() kezeli.
 Az eredmények mentése a csv modullal történik, try és except blokkban, így
 ha a mentés nem sikerül, a program hibaüzenetet ír ki és tovább működik.
 
-Az eredmények mentése a csv modullal történik, try és except blokkban, így
-ha a mentés nem sikerül, a program hibaüzenetet ír ki és tovább működik.
+A CSV fájl mindig a program mappájába kerül (a main.py mellé), akárhonnan
+indítjuk a programot.

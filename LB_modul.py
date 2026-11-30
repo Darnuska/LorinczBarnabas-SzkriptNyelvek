@@ -38,7 +38,9 @@ class LB_ReakcioMero:
         self.kezdet = 0
         self.idozito = None
         self.meresek_szama = 5
-        self.fajlnev = "LB_eredmenyek.csv"
+        mappa = os.path.dirname(os.path.abspath(__file__))
+        self.fajlnev = os.path.join(mappa, "LB_eredmenyek.csv")
+
 
         self.root.title("LB --- Reakcióidő-mérő")
         self.root.geometry("620x640")
@@ -185,7 +187,7 @@ class LB_ReakcioMero:
         except Exception as e:
             messagebox.showerror("Mentési hiba", f"Nem sikerült menteni!\n{e}")
         else:
-            messagebox.showinfo("Mentés", f"Az eredmények mentve: {self.fajlnev}")
+            messagebox.showinfo("Mentés", f"Az eredmények mentve:\n{self.fajlnev}")
 
     def LB_idozito_torles(self):
         if self.idozito is not None:
