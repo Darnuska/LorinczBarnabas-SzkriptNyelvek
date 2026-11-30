@@ -83,6 +83,3 @@ after() időzítő indítja el, az ablak bezárását pedig a protocol() kezeli.
 
 Az eredmények mentése a csv modullal történik, try és except blokkban, így
 ha a mentés nem sikerül, a program hibaüzenetet ír ki és tovább működik.
-
-Az eredmények mentése a csv modullal történik, try és except blokkban, így
-ha a mentés nem sikerül, a program hibaüzenetet ír ki és tovább működik.
